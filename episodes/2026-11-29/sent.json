@@ -1,0 +1,15 @@
+{
+  "episode": "2026-11-29",
+  "started_at": "2026-11-29T06:58:12.810002+00:00",
+  "words": 484,
+  "voice": "fr-CH-ArianeNeural",
+  "errors": [],
+  "duration_s": 156,
+  "measured_wpm": 186.2,
+  "audio_message_id": 85,
+  "text_message_ids": [
+    86
+  ],
+  "ok": true,
+  "finished_at": "2026-11-29T06:59:16.699416+00:00"
+}
