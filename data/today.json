@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-01",
-  "label": "mardi 1 décembre 2026",
-  "weekday": "mardi",
+  "date": "2026-12-02",
+  "label": "mercredi 2 décembre 2026",
+  "weekday": "mercredi",
   "quote": {
-    "text": "Dans les champs de l'observation, le hasard ne favorise que les esprits préparés.",
-    "author": "Louis Pasteur"
+    "text": "Le pessimiste se plaint du vent, l'optimiste espère qu'il va changer, le réaliste ajuste ses voiles.",
+    "author": "William Arthur Ward"
   }
 }
