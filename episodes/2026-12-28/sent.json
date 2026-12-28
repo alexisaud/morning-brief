@@ -1,0 +1,14 @@
+{
+  "episode": "2026-12-28",
+  "started_at": "2026-12-28T06:58:28.459793+00:00",
+  "words": 570,
+  "voice": "fr-CH-ArianeNeural",
+  "errors": [
+    "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ],
+  "duration_s": 197,
+  "measured_wpm": 173.6,
+  "audio_message_id": 146,
+  "ok": false,
+  "finished_at": "2026-12-28T07:01:13.271123+00:00"
+}
